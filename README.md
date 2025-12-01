@@ -1,4 +1,4 @@
-# Desafio-Detective-Quest
+bináriariasafio-Detective-Quest
 // detective.c
 // Mini-sistema: árvore binária (mansão), BST (pistas) e tabela hash (pista->suspeito)
 // Resumido e em português
@@ -10,7 +10,7 @@
 #define MAXN 64
 #define HASH_SIZE 101
 
-/* ------------------ Árvore binária: Mapa da mansão ------------------ */
+/* ------------typedef------------- */
 typedef struct Room {
     char nome[MAXN];
     struct Room *esq;   // corredor/esquerda
@@ -106,7 +106,7 @@ void inorder(Node *r) {
     inorder(r->dir);
 }
 
-/* --------------- Tabela Hash (cadeia) para associar pista -> suspeito --------------- */
+/* ----------Tabela */
 typedef struct Pair {
     char pista[MAXN];
     char suspeito[MAXN];
@@ -173,7 +173,7 @@ void mostrar_hash() {
     }
 }
 
-/* --------------- Funções utilitárias e menu --------------- */
+/* ------------------------ */
 
 void limpar_string(char *s) {
     while (*s && *s != '\n') s++; if (*s=='\n') *s=0;
